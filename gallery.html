@@ -1,0 +1,396 @@
+<!-- FILE 12: gallery.html - Gallery Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Royal Lodge Luxury Experience</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦁</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index2.html" class="logo">
+                <span class="logo-icon">🦁</span>
+                <span class="logo-text">Royal Lodge</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+              
+                </ul>
+                <a href="booking.html" class="book-btn">Book Now</a>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+        <div class="container">
+            <div class="gallery-hero-content">
+                <h1>Visual Journey</h1>
+                <p>Explore our collection of images showcasing the beauty, comfort, and unique experiences at Royal Lodge.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="rooms">Rooms & Suites</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="facilities">Facilities</button>
+                <button class="filter-btn" data-filter="surroundings">Surroundings</button>
+                <button class="filter-btn" data-filter="experiences">Guest Experiences</button>
+            </div>
+            
+            <div class="view-toggle">
+                <button class="view-btn active" id="gridView"><i class="fas fa-th"></i> Grid</button>
+                <button class="view-btn" id="masonryView"><i class="fas fa-th-large"></i> Masonry</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-main">
+        <div class="container">
+            <div class="gallery-container grid-view" id="galleryContainer">
+                <!-- Room Images -->
+                <div class="gallery-item rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Deluxe Double Room" data-index="0">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Deluxe Double Room</h3>
+                                <p>Luxurious comfort with modern amenities</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Double Room" data-index="1">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Luxury Double Room</h3>
+                                <p>Premium accommodation with elegant furnishings</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dining Images -->
+                <div class="gallery-item dining">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant Dining Area" data-index="2">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Restaurant Dining</h3>
+                                <p>Traditional African cuisine in elegant setting</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item dining">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="African Cuisine" data-index="3">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>African Cuisine</h3>
+                                <p>Authentic local dishes prepared daily</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Facilities Images -->
+                <div class="gallery-item facilities">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Lounge Area" data-index="4">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Guest Lounge</h3>
+                                <p>Comfortable seating area for relaxation</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item facilities">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Swimming Pool" data-index="5">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Outdoor Area</h3>
+                                <p>Beautifully maintained gardens and seating</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Surroundings Images -->
+                <div class="gallery-item surroundings">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mountain View" data-index="6">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Mountain Views</h3>
+                                <p>Breathtaking views of surrounding landscapes</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item surroundings">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Nature Reserve" data-index="7">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Nearby Nature</h3>
+                                <p>Access to beautiful natural attractions</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experiences Images -->
+                <div class="gallery-item experiences">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sunset View" data-index="8">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Evening Atmosphere</h3>
+                                <p>Beautiful sunsets from the lodge</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item experiences">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coffee Service" data-index="9">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Morning Coffee</h3>
+                                <p>Fresh coffee served daily in all rooms</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Images -->
+                <div class="gallery-item rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Room Bathroom" data-index="10">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Private Bathroom</h3>
+                                <p>Modern bathroom with premium amenities</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item facilities">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Parking Area" data-index="11">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Secure Parking</h3>
+                                <p>Free on-site private parking</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item surroundings">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Forest View" data-index="12">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Forest Views</h3>
+                                <p>Views of nearby Entabeni State Forest</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item experiences">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1564501049418-3c27787d01e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Breakfast Service" data-index="13">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Breakfast Service</h3>
+                                <p>Delicious breakfast served daily</p>
+                                <button class="view-btn-full"><i class="fas fa-expand"></i> View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMore">
+                    <span>Load More Images</span>
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Upload Section (for admin) -->
+    <section class="upload-section">
+        <div class="container">
+            <div class="upload-container">
+                <h2>Share Your Experience</h2>
+                <p>Guests can upload their photos from their stay at Royal Lodge. Selected photos may be featured on our gallery.</p>
+                
+                <div class="upload-form">
+                    <div class="upload-area" id="uploadArea">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>Drag & Drop or Click to Upload</h3>
+                        <p>Upload your photos (JPG, PNG, max 5MB each)</p>
+                        <input type="file" id="fileUpload" accept="image/*" multiple style="display: none;">
+                        <button class="upload-btn" id="browseBtn">Browse Files</button>
+                    </div>
+                    
+                    <div class="upload-guidelines">
+                        <h4><i class="fas fa-info-circle"></i> Upload Guidelines</h4>
+                        <ul>
+                            <li>Images should be from your stay at Royal Lodge</li>
+                            <li>Maximum file size: 5MB per image</li>
+                            <li>Accepted formats: JPG, PNG</li>
+                            <li>By uploading, you grant Royal Lodge permission to use the images</li>
+                            <li>Please avoid uploading images with people without consent</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guest-gallery">
+                    <h3>Guest Photos</h3>
+                    <div class="guest-photos">
+                        <div class="guest-photo">
+                            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Guest photo">
+                            <div class="guest-caption">
+                                <p>"Beautiful sunset from our room" - Sarah M.</p>
+                            </div>
+                        </div>
+                        <div class="guest-photo">
+                            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w-400&q=80" alt="Guest photo">
+                            <div class="guest-caption">
+                                <p>"Relaxing by the pool" - James K.</p>
+                            </div>
+                        </div>
+                        <div class="guest-photo">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Guest photo">
+                            <div class="guest-caption">
+                                <p>"Our comfortable deluxe room" - The Smith Family</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">&times;</button>
+            <button class="lightbox-nav prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-nav next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            
+            <div class="lightbox-image-container">
+                <img id="lightboxImage" src="" alt="">
+                <div class="lightbox-caption">
+                    <h3 id="lightboxTitle"></h3>
+                    <p id="lightboxDescription"></p>
+                    <div class="lightbox-meta">
+                        <span id="lightboxCategory"></span>
+                        <span id="lightboxIndex"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lightbox-thumbnails" id="lightboxThumbnails">
+                <!-- Thumbnails will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index2.html" class="logo">
+                        <span class="logo-icon">🦁</span>
+                        <span class="logo-text">Royal Lodge</span>
+                    </a>
+                    <p class="footer-description">Experience luxury and authentic African hospitality in the heart of Sibasa.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index2.html">Home</a></li>
+                        <li><a href="about2.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 638 Lutambwe Street, Sibasa, South Africa</p>
+                    <p><i class="fas fa-phone"></i> +27 123 456 7890</p>
+                    <p><i class="fas fa-envelope"></i> info@royallodge.co.za</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Royal Lodge. All rights reserved.</p>
+                <p class="disclaimer">Distance in property description is calculated using © OpenStreetMap</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script2.js"></script>
+    <script src="gallery.js"></script>
+</body>
+</html>
