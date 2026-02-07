@@ -197,13 +197,19 @@ p {
     transition: var(--transition);
 }
 
+/*hero section starts here*/
+/* Hero Section */
 /* Hero Section */
 .hero {
     min-height: 100vh;
     padding-top: 100px;
     position: relative;
     overflow: hidden;
-    background: var(--subtle-gradient);
+    background-image: url('/images/pic.jpg'); /* Added directly to hero */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #f5f5f5; /* Fallback color */
 }
 
 .hero-bg {
@@ -371,12 +377,15 @@ p {
     box-shadow: var(--shadow);
     transition: var(--transition);
     border-radius: 8px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .card-1 {
     top: 0;
     right: 0;
-    background-color: #F1EDE6;
+    background-image: url('/images/about.jpg');
     z-index: 2;
     border: 1px solid rgba(139, 115, 85, 0.1);
 }
@@ -384,7 +393,7 @@ p {
 .card-2 {
     bottom: 0;
     left: 0;
-    background-color: #E8E2D9;
+    background-image: url('/images/about.jpg');
     z-index: 1;
     border: 1px solid rgba(139, 115, 85, 0.1);
 }
@@ -472,7 +481,6 @@ p {
         opacity: 1;
     }
 }
-
 /* About Section */
 .about-section {
     padding: 100px 0;
